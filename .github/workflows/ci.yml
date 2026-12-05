@@ -65,6 +65,7 @@ jobs:
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.11.19"
+          require-checksums: true
           enable-cache: false
       - name: Install dependencies
         run: uv sync --group dev --locked
@@ -91,6 +92,7 @@ jobs:
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.11.19"
+          require-checksums: true
           enable-cache: false
       - name: Install dependencies
         run: uv sync --locked --group dev --group browser
@@ -115,6 +117,7 @@ jobs:
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.11.19"
+          require-checksums: true
           enable-cache: false
       - name: Install dependencies
         run: uv sync --group dev --locked
@@ -141,6 +144,7 @@ jobs:
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.11.19"
+          require-checksums: true
           enable-cache: false
       - name: Install dependencies
         run: uv sync --group dev --locked
