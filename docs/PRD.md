@@ -7,7 +7,7 @@
 
 **Name:** DatasetPeek  
 **Type:** Single-page web app  
-**Current version:** 0.5.1
+**Current version:** 0.5.2
 
 **Goal:**
 > Understand a dataset in seconds.
@@ -120,7 +120,11 @@ This version makes the 0.4.0 triage model reusable without turning DatasetPeek i
 
 ---
 
-### 0.5.1 — Current Version / Export Panel Patch
+### 0.5.2 — Dependency Security Patch
+
+Replace Robyn's transitive `orjson` dependency with `meteorjson` and audit the locked Python environment in CI.
+
+### 0.5.1 — Export Panel Patch
 
 This patch keeps the 0.5.0 profiling and export contracts unchanged while
 improving the report-download hierarchy.
@@ -176,7 +180,7 @@ Existing tools:
 
 ---
 
-## 6. Current Product Behavior (0.5.1)
+## 6. Current Product Behavior (0.5.2)
 
 ### Input
 - Upload:
