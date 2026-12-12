@@ -2,7 +2,8 @@
 
 # DatasetPeek
 
-[![CI](https://github.com/dosorio79/datasetpeek/actions/workflows/ci.yml/badge.svg)](https://github.com/dosorio79/datasetpeek/actions/workflows/ci.yml)
+[![CI](https://github.com/dosorio79/datasetpeek/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/dosorio79/datasetpeek/actions/workflows/ci.yml)
+[![Dependabot security updates enabled](https://img.shields.io/badge/Dependabot-enabled-blue?logo=dependabot)](SECURITY.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.5.3-informational)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-3.12+-blue)](https://www.python.org/)
@@ -189,13 +190,13 @@ make clean     # remove pytest and Python cache files
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and collaboration: branch from
 `dev`, open feature PRs into `dev`, and let the maintainer release through a
-`dev` → `master` PR. The quality/security checks are implemented locally; remote CI activation and
-collaborator protections still require publication and the documented rollout.
+`dev` → `master` PR. GitHub CI runs the quality and dependency audit checks,
+and Dependabot security updates are enabled.
 
 GitHub branch protection is managed with Terraform in `infra/github`.
-The prepared policy requires PRs and four checks on `dev` and `master`, with
-zero mandatory approvals. It has not been applied; see the rollout prerequisites
-below. Fork-only access keeps upstream merging under the maintainer’s control.
+Terraform defines a stricter policy that requires PRs and four checks on both
+branches. See the [branch protection plan](docs/branch-protection-plan.md) for
+the current settings and rollout steps.
 
 See [docs/branch-protection-plan.md](docs/branch-protection-plan.md) for the policy and apply workflow, and [SECURITY.md](SECURITY.md) for security reporting and scan status.
 

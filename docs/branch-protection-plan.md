@@ -5,7 +5,13 @@ Repository: `dosorio79/datasetpeek`
 Branch protection is managed with Terraform in [infra/github](../infra/github).
 Do not edit these rules manually in the GitHub UI except for emergency recovery.
 
-## Prepared policy — not yet applied
+## Live status as of 2026-12-12
+
+The CI workflow and its dependency audit are active on GitHub. Under classic
+branch protection, `master` requires the `test` check and `dev` has no required
+status checks. Dependabot alerts and automated security updates are enabled.
+
+## Planned four-check policy
 
 Both `dev` (integration) and `master` (release) require a PR, up-to-date branch,
 resolved conversations, and these exact CI jobs: `test`, `quality`,
@@ -37,10 +43,8 @@ direct pushes to `dev`. This change prepares stricter rules without applying the
 5. Verify live protections and a subsequent no-drift plan. Test branch routing
    on actual PRs before relying on it for collaborators.
 
-Do not apply early: absent required contexts can prevent merging. CodeQL,
-Dependabot security updates, and private reporting are separate pending GitHub
-settings; secret scanning and push protection were already enabled when read
-on 2026-10-31. No collaborator has been invited by this implementation.
+Apply the stricter policy only after the required job names appear on both
+branches. CodeQL and private reporting have separate rollout steps.
 
 ## Apply Changes
 
