@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/dosorio79/datasetpeek/actions/workflows/ci.yml/badge.svg)](https://github.com/dosorio79/datasetpeek/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-0.5.1-informational)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.5.2-informational)](CHANGELOG.md)
 [![Python](https://img.shields.io/badge/python-3.12+-blue)](https://www.python.org/)
 
 Fast, minimal profiler for CSV and Parquet files.
@@ -181,7 +181,7 @@ make test      # run pytest (browser tests excluded)
 make check     # Ruff lint/format check, mypy, pytest
 make coverage  # branch coverage report for app and main.py
 make browser-test # optional Chromium upload/download smoke test
-make audit     # dependency compatibility and known vulnerabilities (network)
+make audit     # patched JSON backend and known vulnerabilities (network)
 make clean     # remove pytest and Python cache files
 ```
 
