@@ -1,11 +1,12 @@
 [project]
 name = "datasetpeek"
-version = "0.5.1"
+version = "0.5.2"
 description = "Fast, minimal profiler for CSV and Parquet files"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "jinja2>=3.1.6",
+    "meteorjson[orjson]>=3.13.0",
     "polars>=1.39.3",
     "robyn>=0.83.0",
 ]
@@ -14,12 +15,17 @@ dependencies = [
 dev = [
     "coverage>=7.6.1",
     "mypy>=2.4.1",
+    "pip-audit>=2.10.1",
     "pytest>=9.0.3",
     "ruff>=0.17.3",
 ]
 browser = [
     "playwright>=1.48.0",
 ]
+
+[tool.uv]
+# Robyn still requires orjson by name. The meteorjson extra redirects its imports.
+exclude-dependencies = ["orjson"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
