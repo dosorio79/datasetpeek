@@ -11,7 +11,7 @@ and [protection rollout](docs/branch-protection-plan.md).
 
 ## Set up your checkout
 
-Use Python 3.12 and uv. Use uv **0.11.19**, matching CI (the audit command is experimental).
+Use Python 3.12 and uv. Use uv **0.11.19**, matching CI.
 For fork contributions, fork the repository on GitHub, clone your fork, and
 add the upstream repository once:
 
@@ -44,7 +44,7 @@ Run the local checks that mirror CI; the browser journey is separate:
 uv sync --locked --group dev
 make check  # Ruff lint/format check, mypy, pytest
 make coverage  # branch coverage; no fail-under threshold
-make audit  # dependency compatibility and network-backed vulnerability audit
+make audit  # patched JSON backend check and network-backed vulnerability audit
 uv run --locked python main.py
 ```
 
@@ -57,8 +57,8 @@ uv run --locked mypy app main.py
 uv run --locked pytest -q
 uv run --locked coverage run -m pytest -q
 uv run --locked coverage report -m
-uv pip check --python .venv/bin/python
-uv audit --locked --python-version 3.12 --python-platform linux
+uv run --all-groups --locked pytest -q tests/test_json_backend.py
+uv run --all-groups --locked pip-audit --local --progress-spinner off
 ```
 
 Coverage measures line and branch execution for `app` and root `main.py`. It
@@ -85,10 +85,7 @@ success does not prove the hosted check passes, and that job is not one of the
 four prepared required branch-protection checks. Browser tests bind to loopback,
 own their server process, and use synthetic data and settings.
 
-For Windows, the environment interpreter is `.venv/Scripts/python.exe`.
-For a custom `UV_PROJECT_ENVIRONMENT`, point `uv pip check --python` at that
-environment's interpreter. The audit targets the supported CI environment:
-Python 3.12/Linux, with runtime and development dependencies.
+CI audits all locked dependency groups on Python 3.12/Linux.
 
 Use `uv run --locked ruff format .` to apply formatting. Editor Ruff/mypy
 integration is optional; CI remains the shared verification gate. No mandatory

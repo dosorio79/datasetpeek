@@ -181,7 +181,7 @@ make test      # run pytest (browser tests excluded)
 make check     # Ruff lint/format check, mypy, pytest
 make coverage  # branch coverage report for app and main.py
 make browser-test # optional Chromium upload/download smoke test
-make audit     # dependency compatibility and known vulnerabilities (network)
+make audit     # patched JSON backend and known vulnerabilities (network)
 make clean     # remove pytest and Python cache files
 ```
 

@@ -29,8 +29,9 @@ browser-test:
 	uv run --locked --group browser pytest tests/browser -m browser -q
 
 audit:
-	uv pip check --python "$$($(PYTHON) -c 'import sys; print(sys.executable)')"
-	uv audit --locked --python-version 3.12 --python-platform linux
+	uv sync --all-groups --locked
+	uv run --all-groups --locked pytest -q tests/test_json_backend.py
+	uv run --all-groups --locked pip-audit --local --progress-spinner off
 
 clean:
 	rm -rf .pytest_cache
