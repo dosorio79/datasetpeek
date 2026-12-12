@@ -12,6 +12,11 @@ provider "github" {
   owner = var.owner
 }
 
+resource "github_repository_dependabot_security_updates" "repository" {
+  repository = var.repository
+  enabled    = true
+}
+
 # master: fully protected
 
 resource "github_branch_protection" "master" {

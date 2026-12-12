@@ -8,7 +8,11 @@ updates:
     open-pull-requests-limit: 3
     groups:
       python-minor-patch:
+        applies-to: version-updates
         update-types: [minor, patch]
+      python-security:
+        applies-to: security-updates
+        patterns: ["*"]
   - package-ecosystem: github-actions
     directory: /
     target-branch: dev
@@ -17,4 +21,8 @@ updates:
     open-pull-requests-limit: 3
     groups:
       actions-minor-patch:
+        applies-to: version-updates
         update-types: [minor, patch]
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
