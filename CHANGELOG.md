@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project uses semantic versioning tags.
 
+## [0.5.3] - 2026-12-12
+
+### Fixed
+
+- Place the profiling-scope note in the file summary so readers can see which data was profiled and whether an exported sample limits the results.
+
 ## [0.5.2] - 2026-12-12
 
 ### Security
