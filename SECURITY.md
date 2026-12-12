@@ -19,12 +19,12 @@ Robyn 0.88.0 declares `orjson` in its package metadata. The uv lock excludes
 it, and `meteorjson[orjson]` provides the compatible import. Revisit this
 substitution before Trail of Bits' maintenance window ends on May 31, 2027.
 
-The CI workflow runs this audit for PRs, integration/release pushes, and weekly
-after the workflow reaches the default branch. Dependency/service failures
-fail the job; they are not clean audit results. Review Dependabot PRs manually.
+The CI workflow runs this audit for PRs, pushes to `dev` and `master`, and
+weekly on the default branch. Dependency and advisory service failures fail
+the job. Review Dependabot PRs manually.
 
 Secret scanning and push protection were enabled when checked on 2026-10-31.
-Dependabot security updates are declared in `infra/github/main.tf` and take
-effect when that Terraform configuration is applied. CodeQL default setup
-remains pending. Scans cannot guarantee that code or packages are safe. A
+Dependabot alerts and automated security updates are enabled. Terraform manages
+the security-update setting. CodeQL default setup remains pending.
+Scans cannot guarantee that code or packages are safe. A
 leaked credential needs rotation even if its file is later ignored.
