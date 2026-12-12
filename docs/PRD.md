@@ -7,7 +7,7 @@
 
 **Name:** DatasetPeek  
 **Type:** Single-page web app  
-**Current version:** 0.5.2
+**Current version:** 0.5.3
 
 **Goal:**
 > Understand a dataset in seconds.
@@ -120,6 +120,10 @@ This version makes the 0.4.0 triage model reusable without turning DatasetPeek i
 
 ---
 
+### 0.5.3 — Profiling Scope Note
+
+Show the profiling-scope note with the file summary and keep the exported-sample caveat visible.
+
 ### 0.5.2 — Dependency Security Patch
 
 Replace Robyn's transitive `orjson` dependency with `meteorjson` and audit the locked Python environment in CI.
@@ -180,7 +184,7 @@ Existing tools:
 
 ---
 
-## 6. Current Product Behavior (0.5.2)
+## 6. Current Product Behavior (0.5.3)
 
 ### Input
 - Upload:
