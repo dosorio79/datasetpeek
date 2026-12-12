@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project uses semantic versioning tags.
 
+## [0.5.2] - 2026-12-12
+
+### Security
+
+- Replace Robyn's vulnerable transitive `orjson` dependency with the `meteorjson` compatibility package.
+- Audit all locked Python dependency groups with pip-audit and verify that Robyn loads the patched JSON backend.
+- Enable Dependabot security updates.
+
 ## [0.5.1] - 2026-11-01
 
 ### Changed
