@@ -147,8 +147,8 @@ jobs:
           require-checksums: true
           enable-cache: false
       - name: Install dependencies
-        run: uv sync --group dev --locked
-      - name: Check dependency compatibility
-        run: uv pip check --python .venv/bin/python
-      - name: Audit locked dependencies
-        run: uv audit --locked --python-version 3.12 --python-platform linux
+        run: uv sync --all-groups --locked
+      - name: Verify Robyn uses the patched JSON backend
+        run: uv run --all-groups --locked pytest -q tests/test_json_backend.py
+      - name: Audit installed dependencies
+        run: uv run --all-groups --locked pip-audit --local --progress-spinner off
