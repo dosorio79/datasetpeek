@@ -4,10 +4,9 @@ Start work from `dev` and submit a pull request back into `dev`. The maintainer
 reviews and merges contributions, then opens a release PR from `dev` into
 `master`. This repository uses `master` as its main/release branch, not `main`.
 
-**Rollout status:** Quality tooling and CI configuration are implemented locally.
-The new checks and branch protections are not active on GitHub until published,
-verified, and applied. See the [quality and security plan](docs/superpowers/plans/2026-10-31-repository-quality-security.md)
-and [protection rollout](docs/branch-protection-plan.md).
+GitHub CI runs the quality and dependency audit checks. See the
+[branch protection plan](docs/branch-protection-plan.md) for the currently
+enforced rules and the planned four-check policy.
 
 ## Set up your checkout
 
