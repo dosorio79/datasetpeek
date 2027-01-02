@@ -7,7 +7,7 @@
 
 **Name:** DatasetPeek  
 **Type:** Single-page web app  
-**Current version:** 0.5.3
+**Current version:** 0.5.4
 
 **Goal:**
 > Understand a dataset in seconds.
@@ -120,6 +120,10 @@ This version makes the 0.4.0 triage model reusable without turning DatasetPeek i
 
 ---
 
+### 0.5.4 — Maintenance Patch
+
+Update the tools used for coverage, type checking, linting and browser tests. Profiling behavior and export formats are unchanged.
+
 ### 0.5.3 — Profiling Scope Note
 
 Show the profiling-scope note with the file summary and keep the exported-sample caveat visible.
@@ -184,7 +188,7 @@ Existing tools:
 
 ---
 
-## 6. Current Product Behavior (0.5.3)
+## 6. Current Product Behavior (0.5.4)
 
 ### Input
 - Upload:
