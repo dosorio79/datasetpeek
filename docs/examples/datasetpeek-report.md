@@ -1,6 +1,6 @@
 # DatasetPeek Profile Report
 
-DatasetPeek version: 0.5.1
+DatasetPeek version: 0.5.4
 
 ## File Summary
 
