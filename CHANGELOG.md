@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project uses semantic versioning tags.
 
+## [0.5.4] - 2027-01-02
+
+### Changed
+
+- Update coverage to 7.18.1, mypy to 2.5.0, Ruff to 0.17.8 and Playwright to 1.66.1. The mypy update also brings in librt 0.17.0 and mypy-extensions 1.2.0.
+- Refresh the example report version labels. Runtime dependencies and report formats are unchanged.
+
 ## [0.5.3] - 2026-12-12
 
 ### Fixed
